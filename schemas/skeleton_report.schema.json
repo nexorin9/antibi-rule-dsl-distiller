@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibi-rule-dsl-distiller.local/schemas/skeleton_report.schema.json",
+  "title": "antibi.skeleton_report.v1",
+  "description": "antibi-rule-dsl-distiller 反迁移核 distill 子命令产物：把 .sql / .py / .js / .xlsx 抽成 RuleSkeleton 列表 + UnmappedNote 列表，附 schema 与 schema_version 字段便于 T38 校验。unmapped 不静默丢弃；空骨架仍保留 is_empty=true。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schema_version",
+    "meta",
+    "skeletons",
+    "unmapped_notes",
+    "summary"
+  ],
+  "properties": {
+    "schema": {
+      "description": "报告 schema 命名空间（与 src/output/json_format.rs::schema_name::SKELETON 对齐）",
+      "type": "string",
+      "const": "antibi.skeleton_report.v1"
+    },
+    "schema_version": {
+      "description": "报告 schema 版本号（v1）",
+      "type": "string",
+      "const": "v1"
+    },
+    "meta": { "$ref": "#/$defs/ReportMeta" },
+    "skeletons": {
+      "description": "RuleSkeleton 列表（按 skeleton_id 字典序稳定排序；空骨架保留）",
+      "type": "array",
+      "items": { "$ref": "#/$defs/RuleSkeleton" }
+    },
+    "unmapped_notes": {
+      "description": "未映射节点（按 source_kind → file_path → line → col → reason 排序）；不静默丢弃",
+      "type": "array",
+      "items": { "$ref": "#/$defs/UnmappedNote" }
+    },
+    "summary": { "$ref": "#/$defs/ReportSummary" }
+  },
+  "$defs": {
+    "ReportMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input_dir", "out_dir", "generated_at", "operator", "engine_version"],
+      "properties": {
+        "input_dir": { "description": "输入目录绝对路径", "type": "string", "minLength": 1 },
+        "out_dir": { "description": "输出目录绝对路径", "type": "string", "minLength": 1 },
+        "generated_at": {
+          "description": "生成时间（ISO 8601 / RFC 3339）",
+          "type": "string",
+          "minLength": 1
+        },
+        "operator": {
+          "description": "操作者（CLI --operator 注入；缺省 unknown）",
+          "type": "string",
+          "minLength": 1
+        },
+        "engine_version": {
+          "description": "引擎版本号（env!(CARGO_PKG_VERSION)）",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ReportSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fact_count",
+        "skeleton_count",
+        "non_empty_skeleton_count",
+        "predicate_count",
+        "unmapped_count",
+        "unmapped_by_reason"
+      ],
+      "properties": {
+        "fact_count": { "description": "输入 UnifiedFact 总数", "type": "integer", "minimum": 0 },
+        "skeleton_count": { "description": "骨架总数（含空骨架）", "type": "integer", "minimum": 0 },
+        "non_empty_skeleton_count": {
+          "description": "非空骨架数（predicates.len() > 0）",
+          "type": "integer",
+          "minimum": 0
+        },
+        "predicate_count": { "description": "谓词 IR 总数", "type": "integer", "minimum": 0 },
+        "unmapped_count": { "description": "未映射节点总数", "type": "integer", "minimum": 0 },
+        "unmapped_by_reason": {
+          "description": "按 UnmappedReason snake_case 分桶的计数",
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "RuleSkeleton": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "skeleton_id",
+        "predicates",
+        "source_anchors",
+        "unmapped_notes",
+        "is_empty"
+      ],
+      "properties": {
+        "skeleton_id": {
+          "description": "骨架 ID（确定性格式 skel-{source_kind}-{first_line:04}-{predicate_count:02}）",
+          "type": "string",
+          "minLength": 1
+        },
+        "predicates": {
+          "description": "该骨架下所有 RulePredicateIR；空骨架时为空数组",
+          "type": "array"
+        },
+        "source_anchors": {
+          "description": "该骨架下所有事实锚点（含 predicates 之外的 raw 锚点）",
+          "type": "array",
+          "items": { "$ref": "#/$defs/SourceAnchor" }
+        },
+        "unmapped_notes": {
+          "description": "该骨架下未映射节点",
+          "type": "array",
+          "items": { "$ref": "#/$defs/UnmappedNote" }
+        },
+        "is_empty": {
+          "description": "predicates 为空时为 true；保留骨架不静默丢弃",
+          "type": "boolean"
+        }
+      }
+    },
+    "UnmappedNote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_anchor", "reason", "hint_zh"],
+      "properties": {
+        "source_anchor": {
+          "description": "事实原始来源锚点",
+          "allOf": [{ "$ref": "#/$defs/SourceAnchor" }]
+        },
+        "reason": {
+          "description": "归类原因（snake_case，6 类枚举 + 1 兜底）",
+          "type": "string",
+          "enum": [
+            "dynamic_sql",
+            "blackbox_dll",
+            "excel_formula",
+            "ambiguous_predicate",
+            "unresolved_identifier",
+            "empty_payer_doc",
+            "other"
+          ]
+        },
+        "hint_zh": {
+          "description": "中文提示（≥ 8 汉字，便于临床药师 / 信息科阅读）",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "SourceAnchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "file_path", "line", "col", "raw_text"],
+      "properties": {
+        "source_kind": {
+          "description": "来源类型（sql / config / excel，对应 SourceKind serde rename_all=snake_case）",
+          "type": "string",
+          "enum": ["sql", "config", "excel"]
+        },
+        "file_path": {
+          "description": "源文件相对 / 绝对路径；非空字符串",
+          "type": "string",
+          "minLength": 1
+        },
+        "line": {
+          "description": "1-based 行号（SQL/Config）；Excel 中为 sheet 内 1-based 行",
+          "type": "integer",
+          "minimum": 1
+        },
+        "col": {
+          "description": "1-based 列号（SQL/Config 按字符）；Excel 中为 0-based 列",
+          "type": "integer",
+          "minimum": 0
+        },
+        "sheet": {
+          "description": "Excel 工作表名；非 Excel 来源为 null",
+          "type": ["string", "null"]
+        },
+        "raw_text": {
+          "description": "锚点附近原文片段（UTF-8 安全切片）",
+          "type": "string"
+        }
+      }
+    }
+  }
+}

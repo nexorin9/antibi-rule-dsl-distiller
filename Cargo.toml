@@ -1,0 +1,64 @@
+[package]
+name = "antibi-rule-dsl-distiller"
+version = "0.1.0"
+edition = "2021"
+authors = ["ChaosForge Round 072"]
+description = "将现网 HIS / 合理用药系统中的硬编码抗菌药物规则反向蒸馏为受限、可审计、可版本化的 DSL 资产"
+license = "MIT"
+
+[[bin]]
+name = "antibi-rule-dsl-distiller"
+path = "src/main.rs"
+
+[dependencies]
+# ---------- MVP 骨架（T01 即用）----------
+# CLI
+clap = { version = "4.5", features = ["derive"] }
+# 错误处理
+thiserror = "1.0"
+# 序列化
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# 时间戳
+chrono = { version = "0.4", features = ["serde"] }
+
+# ---------- 后续 task 接入（默认编译通过即可）----------
+# 哈希（SM3 + SHA-256 双指纹，T22 启用）
+sha2 = "0.10"
+sm3 = "0.5"
+# Excel 读取（T04 启用；`dates` 让 ExcelDateTime 可序列化为 ISO 时间串）
+calamine = { version = "0.26", features = ["dates"] }
+# 配置层（T29 启用；解析 config.toml.default）
+toml = "0.8"
+
+# ---------- T02 SQL AST 读取（默认开启）----------
+tree-sitter = "0.19.3"
+tree-sitter-sql = "0.0.2"
+# ---------- T14 DSL grammar（默认开启，关键字白名单编译期断言依赖）----------
+peg = "0.8"
+# ---------- JSON Schema 校验（T38：默认开启；feature flag off 时跳过校验）----------
+jsonschema = "0.29"
+# 合成事件生成（T17 启用；replay/event_gen.rs 直接使用 rand 0.8）
+rand = "0.8"
+# ZIP 打包（T25 默认开启；飞检材料 ZIP 是 MVP 主交付物之一）
+zip = { version = "2", default-features = false, features = ["deflate"] }
+# 离线双签核 PDF（T24；使用内置字体，不依赖外部服务）
+printpdf = "0.8"
+
+[dev-dependencies]
+assert_cmd = "2.0"
+predicates = "3.0"
+proptest = "1.0"
+tempfile = "3.0"
+# T04：用于生成含合并单元格 / 公式 / 日期与数字的 xlsx 脱敏 fixture
+rust_xlsxwriter = "0.79"
+
+[features]
+default = []
+# feature flag 关闭时 schema_check 模块跳过 JSON Schema 校验（仅返回 Ok）
+no-schema = []
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,53 @@
+# 敏感 / 运行时文件 — 不进入 GitHub
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+.yarn/
+.pnpm-store/
+
+# Rust
+target/
+dist/
+build/
+coverage/
+
+# Next / Nuxt
+.next/
+.nuxt/
+
+# 数据 / 日志 / 缓存
+data/
+logs/
+.cache/
+tmp/
+temp/
+*.log
+*.tmp
+*.temp
+
+# Python 缓存
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Round 元数据（属于 round root，不属于本项目）
+score.json
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

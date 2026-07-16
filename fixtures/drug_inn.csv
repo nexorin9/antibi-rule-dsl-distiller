@@ -1,0 +1,67 @@
+# 抗菌药物通用名 / 商品名 INN 表
+# 格式: chinese_lit,latin_lit
+# 第 1 列：中文通用名 / 商品名（用于中文 HIS / Excel 阈值表 / Python 配置字面量匹配）
+# 第 2 列：英文 INN（用于 SQL / JavaScript 配置字面量匹配）
+# 第 1 列在中文报表中常见；第 2 列覆盖英文存储过程与 JS/TS 配置
+#
+# 反迁移核（M-1，T07）通过该表识别 Drug 谓词；不命中字面量由 T10 进入 unmapped。
+# 本表为脱敏示例（无真实批号 / 患者 / 厂商标识），便于离线 MVP 验证。
+#
+# 顺序：按 DrugClass 分组（CARBAPENEM / GLYCOPEPTIDE / ... / ANTIFUNGAL_VORICONAZOLE），
+# 便于人工审计与 grep。
+
+# ===== 碳青霉烯类 (Carbapenem) =====
+美罗培南,meropenem
+亚胺培南,imipenem
+厄他培南,ertapenem
+帕尼培南,panipenem
+
+# ===== 糖肽类 (Glycopeptide) =====
+万古霉素,vancomycin
+替考拉宁,teicoplanin
+
+# ===== 噁唑烷酮类 (Oxazolidinone) =====
+利奈唑胺,linezolid
+特地唑胺,tedizolid
+
+# ===== 甘氨酰环素类 (Glycylcycline) =====
+替加环素,tigecycline
+依拉环素,eravacycline
+
+# ===== 脂肽类 (Lipopeptide) =====
+达托霉素,daptomycin
+特拉万星,telavancin
+
+# ===== 多粘菌素类 (Polymyxin) =====
+多粘菌素B,polymyxin_b
+多粘菌素E,polymyxin_e
+粘菌素,colistin
+
+# ===== 第三代头孢菌素 (Cephalosporin_3rd) =====
+头孢曲松,ceftriaxone
+头孢噻肟,cefotaxime
+头孢哌酮舒巴坦,cefoperazone_sulbactam
+头孢他啶,ceftazidime
+
+# ===== 第四代头孢菌素 (Cephalosporin_4th) =====
+头孢吡肟,cefepime
+头孢噻利,cefoselis
+
+# ===== 氟喹诺酮类 (Quinolone) =====
+左氧氟沙星,levofloxacin
+莫西沙星,moxifloxacin
+环丙沙星,ciprofloxacin
+
+# ===== 大环内酯类 (Macrolide) =====
+阿奇霉素,azithromycin
+红霉素,erythromycin
+克拉霉素,clarithromycin
+
+# ===== 氨基糖苷类 (Aminoglycoside) =====
+阿米卡星,amikacin
+庆大霉素,gentamicin
+妥布霉素,tobramycin
+
+# ===== 抗真菌 (Antifungal_Voriconazole) =====
+伏立康唑,voriconazole
+两性霉素B,amphotericin_b

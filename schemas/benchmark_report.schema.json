@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibi-rule-dsl-distiller.local/schemas/benchmark_report.schema.json",
+  "title": "antibi.benchmark_report.v1",
+  "description": "antibi-rule-dsl-distiller M-3 回放与 benchmark 产物：在合成事件上跑 OriginalRunner + DslRunner + NaiveBaseline 三方对比，输出三档分类（agree / differ / unmapped）+ 朴素 baseline 对照 + 性能均值 + 确定性 fingerprint。coverage_pct 故意排除 unmapped（语义不能等价）。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "schema_version",
+    "total_events",
+    "agree_count",
+    "differ_count",
+    "unmapped_count",
+    "coverage_pct",
+    "naive_baseline_hit_count",
+    "naive_baseline_miss_count",
+    "naive_baseline_hit_ratio",
+    "naive_baseline_agree_with_original",
+    "naive_baseline_agree_ratio",
+    "performance_ms_avg",
+    "note_zh",
+    "fingerprint"
+  ],
+  "properties": {
+    "schema": {
+      "description": "报告 schema 命名空间（与 src/output/json_format.rs::schema_name::BENCHMARK 对齐）",
+      "type": "string",
+      "const": "antibi.benchmark_report.v1"
+    },
+    "schema_version": {
+      "description": "报告 schema 版本号（v1）",
+      "type": "string",
+      "const": "v1"
+    },
+    "total_events": {
+      "description": "事件总数；与 agree + differ + unmapped 三档合计相等",
+      "type": "integer",
+      "minimum": 0
+    },
+    "agree_count": {
+      "description": "agree 分类计数（Hit/Hit 或 Miss/Miss）",
+      "type": "integer",
+      "minimum": 0
+    },
+    "differ_count": {
+      "description": "differ 分类计数（Hit/Miss 或 Miss/Hit）",
+      "type": "integer",
+      "minimum": 0
+    },
+    "unmapped_count": {
+      "description": "unmapped 分类计数（含 BlackBox / unmapped_notes 非空）",
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage_pct": {
+      "description": "DSL/原实现 一致率 = agree / (total - unmapped)；故意排除 unmapped（语义不能等价）",
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "naive_baseline_hit_count": {
+      "description": "朴素 baseline 命中数（关键词包含命中）",
+      "type": "integer",
+      "minimum": 0
+    },
+    "naive_baseline_miss_count": {
+      "description": "朴素 baseline 未命中数",
+      "type": "integer",
+      "minimum": 0
+    },
+    "naive_baseline_hit_ratio": {
+      "description": "朴素 baseline 命中率 ∈ [0, 1]",
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "naive_baseline_agree_with_original": {
+      "description": "朴素 baseline 与原实现一致数（视为「朴素近似率」，应显著低于 DSL 一致率）",
+      "type": "integer",
+      "minimum": 0
+    },
+    "naive_baseline_agree_ratio": {
+      "description": "朴素 baseline 与原实现一致率 ∈ [0, 1]",
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "performance_ms_avg": {
+      "description": "平均单条事件求值耗时（毫秒）；0 表示空事件集",
+      "type": "number",
+      "minimum": 0.0
+    },
+    "note_zh": {
+      "description": "中文备注（含三档计数 + sanity check 提示）",
+      "type": "string",
+      "minLength": 1
+    },
+    "fingerprint": {
+      "description": "确定性 fingerprint（agree/differ/unmapped + baseline + 合计计数）",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

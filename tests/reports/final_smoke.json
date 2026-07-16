@@ -1,0 +1,77 @@
+{
+  "engine_version": "0.1.0",
+  "generated_at": "2026-07-16T04:08:53.010746+00:00",
+  "outcomes": [
+    {
+      "all_ok": true,
+      "exit_codes": {
+        "diff": 0,
+        "distill": 0,
+        "replay": 0,
+        "sign_off": 0,
+        "validate": 0,
+        "verify": 0
+      },
+      "expected_min_products": 4,
+      "failed_step": null,
+      "fixture_dir": "/Users/kamini/Desktop/RUN/Agent-CFRS/projects/round_072_20260716_044417/antibi-rule-dsl-distiller/fixtures/sample",
+      "fixture_name": "sample",
+      "product_count": 11
+    },
+    {
+      "all_ok": true,
+      "exit_codes": {
+        "diff": 0,
+        "distill": 0,
+        "replay": 0,
+        "sign_off": 0,
+        "validate": 0,
+        "verify": 0
+      },
+      "expected_min_products": 4,
+      "failed_step": null,
+      "fixture_dir": "/Users/kamini/Desktop/RUN/Agent-CFRS/projects/round_072_20260716_044417/antibi-rule-dsl-distiller/fixtures/edge",
+      "fixture_name": "edge",
+      "product_count": 11
+    },
+    {
+      "all_ok": true,
+      "exit_codes": {
+        "diff": 0,
+        "distill": 0,
+        "replay": 0,
+        "sign_off": 0,
+        "validate": 0,
+        "verify": 0
+      },
+      "expected_min_products": 4,
+      "failed_step": null,
+      "fixture_dir": "/Users/kamini/Desktop/RUN/Agent-CFRS/projects/round_072_20260716_044417/antibi-rule-dsl-distiller/fixtures/integration",
+      "fixture_name": "integration",
+      "product_count": 11
+    },
+    {
+      "all_ok": true,
+      "exit_codes": {
+        "diff": 0,
+        "distill": 0,
+        "replay": 0,
+        "sign_off": 0,
+        "validate": 0,
+        "verify": 0
+      },
+      "expected_min_products": 4,
+      "failed_step": null,
+      "fixture_dir": "/var/folders/31/5w10zmkx4pl1mvh3408gj01h0000gn/T/.tmpYwK8PM",
+      "fixture_name": "replay_1k",
+      "product_count": 11
+    }
+  ],
+  "report_version": "v1",
+  "summary": {
+    "all_ok": true,
+    "failed": 0,
+    "ok": 4,
+    "total_fixtures": 4
+  }
+}

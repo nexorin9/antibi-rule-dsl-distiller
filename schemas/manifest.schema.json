@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://antibi-rule-dsl-distiller.local/schemas/manifest.schema.json",
+  "title": "antibi.manifest.v1",
+  "description": "antibi-rule-dsl-distiller 反迁移核 manifest 契约：每条 DSL 输出对应一条 ManifestEntry，含 SM3/SHA-256 双指纹 + source_anchors + 操作者 + 引擎版本，便于审计与人工闭环。中文 description 便于临床药师 / 信息科人工核对。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["entries", "summary", "generated_at", "engine_version"],
+  "properties": {
+    "entries": {
+      "description": "ManifestEntry 列表，按 (source_kind_first_anchor, rule_id) 字典序稳定排序",
+      "type": "array",
+      "items": { "$ref": "#/$defs/ManifestEntry" }
+    },
+    "summary": { "$ref": "#/$defs/ManifestSummary" },
+    "generated_at": {
+      "description": "manifest 自身生成时间（RFC 3339 / ISO 8601，例如 2026-07-16T07:55:30Z）",
+      "type": "string",
+      "minLength": 1
+    },
+    "engine_version": {
+      "description": "引擎版本号（env!(\"CARGO_PKG_VERSION\")，如 0.1.0）",
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "ManifestEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule_id",
+        "source_anchors",
+        "dsl_path",
+        "dsl_sm3",
+        "dsl_sha256",
+        "unmapped_count",
+        "created_at",
+        "operator",
+        "version"
+      ],
+      "properties": {
+        "rule_id": {
+          "description": "规则唯一 ID（如 crb-carbapenem-special），非空",
+          "type": "string",
+          "minLength": 1
+        },
+        "source_anchors": {
+          "description": "反向追溯到原始 SQL / Config / Excel 的所有锚点；空数组也允许，但 summary.anchor_total 应为 0",
+          "type": "array",
+          "items": { "$ref": "#/$defs/SourceAnchor" }
+        },
+        "dsl_path": {
+          "description": "DSL 译文文件的相对 / 绝对路径",
+          "type": "string",
+          "minLength": 1
+        },
+        "dsl_sm3": {
+          "description": "DSL 文件 SM3 指纹（国密，64 个十六进制字符 / 256 bit）",
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "dsl_sha256": {
+          "description": "DSL 文件 SHA-256 指纹（跨院互通，64 个十六进制字符）",
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        },
+        "unmapped_count": {
+          "description": "该规则相关的 unmapped 节点数；显式呈现 0，禁止 silently skip",
+          "type": "integer",
+          "minimum": 0
+        },
+        "created_at": {
+          "description": "该条目创建时间（RFC 3339 / ISO 8601）",
+          "type": "string",
+          "minLength": 1
+        },
+        "operator": {
+          "description": "操作者（CLI --operator 注入；缺省回落 DEFAULT_OPERATOR=unknown）",
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "description": "引擎版本号（与顶层 engine_version 一致；保留字段便于跨条目追溯）",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "SourceAnchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_kind", "file_path", "line", "col", "raw_text"],
+      "properties": {
+        "source_kind": {
+          "description": "来源类型（sql / config / excel，对应 SourceKind serde rename_all=snake_case）",
+          "type": "string",
+          "enum": ["sql", "config", "excel"]
+        },
+        "file_path": {
+          "description": "源文件相对 / 绝对路径；非空字符串",
+          "type": "string",
+          "minLength": 1
+        },
+        "line": {
+          "description": "1-based 行号（SQL/Config）；Excel 中为 sheet 内 1-based 行",
+          "type": "integer",
+          "minimum": 1
+        },
+        "col": {
+          "description": "1-based 列号（SQL/Config 按字符）；Excel 中为 0-based 列",
+          "type": "integer",
+          "minimum": 0
+        },
+        "sheet": {
+          "description": "Excel 工作表名；非 Excel 来源为 null",
+          "type": ["string", "null"]
+        },
+        "raw_text": {
+          "description": "锚点附近原文片段（UTF-8 安全切片）",
+          "type": "string"
+        }
+      }
+    },
+    "ManifestSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry_count",
+        "unmapped_total",
+        "anchor_total",
+        "anchor_by_source_kind"
+      ],
+      "properties": {
+        "entry_count": {
+          "description": "ManifestEntry 总数",
+          "type": "integer",
+          "minimum": 0
+        },
+        "unmapped_total": {
+          "description": "所有条目 unmapped_count 之和",
+          "type": "integer",
+          "minimum": 0
+        },
+        "anchor_total": {
+          "description": "所有 source_anchor 总数",
+          "type": "integer",
+          "minimum": 0
+        },
+        "anchor_by_source_kind": {
+          "description": "按 source_kind 统计的 anchor 数（BTreeMap → JSON object）",
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

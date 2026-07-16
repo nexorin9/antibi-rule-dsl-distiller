@@ -1,0 +1,67 @@
+# antibi-rule-dsl-distiller · 默认配置（T29）
+#
+# 说明：本文件是 CLI `--config <path>` 缺省回落目标；用户可在仓库根或
+# 项目子目录放置自定义 config.toml 后通过 `--config ./config.toml` 显式接入。
+#
+# 严禁写入：真实 IP、真实路径、密钥 / 令牌 / 患者姓名 / 住院号 / 身份证号。
+# CI 用 grep 守护关键字白名单字面量与 src/dsl/keywords.rs 完全一致。
+
+# ------------------------------------------------------------------
+# [meta]
+# ------------------------------------------------------------------
+# 三档严格度：loose / default / strict
+#   loose   — 仅校验语法 + 时间窗（DSL 关键字合法性 + within_days 1..=365）
+#   default — 在 loose 基础上加枚举白名单校验（drug_class / doctor_level / ...）
+#   strict  — 在 default 基础上加 evidence 完整性（guideline_id / payer_doc
+#             必填且非空；用于飞检 / 等级评审等高合规场景）
+strictness = "default"
+
+# SM3 引擎默认值（MVP 仅 builtin）
+sm3_engine = "builtin"
+
+# ------------------------------------------------------------------
+# [paths]
+# ------------------------------------------------------------------
+# 输入 / 输出目录（CLI 子命令 --input-dir / --out-dir 优先；config 仅作 fallback）
+input_dir  = "./fixtures/sample"
+output_dir = "./out"
+
+# ------------------------------------------------------------------
+# [meta]
+# ------------------------------------------------------------------
+# manifest.json 中 operator 字段的缺省值（T22 启用）；CLI --operator 优先
+meta_default_operator = "unknown"
+
+# ------------------------------------------------------------------
+# [benchmark]
+# ------------------------------------------------------------------
+# replay --bench 在事件数低于该阈值时打印 WARN（不阻塞）；T34 perf 同样引用
+benchmark_event_threshold = 200
+
+# ------------------------------------------------------------------
+# [dsl]
+# ------------------------------------------------------------------
+# 关键字白名单（必须与 src/dsl/keywords.rs 的 KEYWORDS 字面量完全一致）。
+# 修改顺序必须与 dsl::KEYWORDS 一致；长度硬上限 20 由编译期 assert 守护。
+keywords = [
+    "rule",
+    "when",
+    "and",
+    "or",
+    "not",
+    "in",
+    "in_class",
+    "in_subtype",
+    "level",
+    "doctor",
+    "drug",
+    "microbiology",
+    "pre_submitted",
+    "within_days",
+    "then",
+    "recommend",
+    "evidence",
+    "guideline_id",
+    "payer_doc",
+    "hash",
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "event_id": "evt-000001",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:00:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000002",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:01:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000003",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:02:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000004",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:03:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000005",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:04:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000006",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:05:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000007",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:06:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000008",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:07:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000009",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:08:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000010",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:09:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000011",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:10:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000012",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:11:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000013",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:12:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000014",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:13:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000015",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:14:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000016",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:15:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000017",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:16:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000018",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:17:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000019",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:18:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000020",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:19:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000021",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:20:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000022",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:21:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000023",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:22:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000024",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:23:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000025",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:24:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000026",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:25:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000027",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:26:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000028",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:27:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000029",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:28:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000030",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:29:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000031",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:30:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000032",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:31:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000033",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:32:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000034",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:33:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000035",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:34:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000036",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:35:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000037",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:36:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000038",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:37:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000039",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:38:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000040",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:39:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000041",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:40:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000042",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:41:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000043",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:42:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000044",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:43:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000045",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:44:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000046",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:45:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000047",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:46:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000048",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:47:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000049",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:48:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000050",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:49:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000051",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:50:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000052",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:51:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000053",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:52:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000054",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:53:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000055",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:54:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000056",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:55:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000057",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:56:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000058",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:57:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000059",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T09:58:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000060",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T09:59:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000061",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:00:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000062",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:01:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000063",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:02:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000064",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:03:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000065",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:04:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000066",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:05:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000067",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:06:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000068",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:07:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000069",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:08:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000070",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:09:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000071",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:10:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000072",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:11:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000073",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:12:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000074",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:13:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000075",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:14:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000076",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:15:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000077",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:16:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000078",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:17:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000079",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:18:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000080",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:19:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000081",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:20:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000082",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:21:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000083",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:22:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000084",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:23:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000085",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:24:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000086",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:25:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000087",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:26:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000088",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:27:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000089",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:28:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000090",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:29:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000091",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:30:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000092",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:31:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000093",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:32:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000094",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:33:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000095",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:34:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000096",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:35:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000097",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:36:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000098",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:37:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000099",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:38:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000100",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:39:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000101",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:40:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000102",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:41:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000103",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:42:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000104",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:43:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000105",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:44:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000106",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:45:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000107",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:46:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000108",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:47:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000109",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:48:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000110",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:49:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000111",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:50:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000112",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:51:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000113",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:52:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000114",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:53:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000115",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:54:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000116",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:55:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000117",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:56:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000118",
+    "drug_class": "carbapenem",
+    "doctor_level": "resident",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:57:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000119",
+    "drug_class": "carbapenem",
+    "doctor_level": "attending",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T10:58:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000120",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 7,
+    "ts": "2026-07-16T10:59:00",
+    "kind": "hit"
+  },
+  {
+    "event_id": "evt-000121",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:00:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000122",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:01:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000123",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:02:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000124",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:03:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000125",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:04:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000126",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:05:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000127",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:06:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000128",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:07:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000129",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:08:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000130",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:09:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000131",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:10:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000132",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:11:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000133",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:12:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000134",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:13:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000135",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:14:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000136",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:15:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000137",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:16:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000138",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:17:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000139",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:18:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000140",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:19:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000141",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:20:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000142",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:21:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000143",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:22:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000144",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:23:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000145",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:24:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000146",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:25:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000147",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:26:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000148",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:27:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000149",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:28:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000150",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:29:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000151",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:30:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000152",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:31:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000153",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:32:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000154",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:33:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000155",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:34:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000156",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:35:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000157",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:36:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000158",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:37:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000159",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:38:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000160",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:39:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000161",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:40:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000162",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:41:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000163",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:42:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000164",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:43:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000165",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:44:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000166",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:45:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000167",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:46:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000168",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:47:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000169",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:48:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000170",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:49:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000171",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:50:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000172",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:51:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000173",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:52:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000174",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:53:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000175",
+    "drug_class": "glycopeptide",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:54:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000176",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:55:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000177",
+    "drug_class": "quinolone",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:56:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000178",
+    "drug_class": "glycopeptide",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:57:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000179",
+    "drug_class": "cephalosporin3rd",
+    "doctor_level": "chief",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:58:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000180",
+    "drug_class": "quinolone",
+    "doctor_level": "attending",
+    "microbiology": "pre_submit",
+    "time_window_days": 3,
+    "ts": "2026-07-16T11:59:00",
+    "kind": "miss"
+  },
+  {
+    "event_id": "evt-000181",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:00:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000182",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:01:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000183",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:02:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000184",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:03:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000185",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:04:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000186",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:05:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000187",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:06:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000188",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:07:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000189",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:08:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000190",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:09:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000191",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:10:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000192",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:11:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000193",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:12:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000194",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:13:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000195",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:14:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000196",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:15:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000197",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:16:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000198",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:17:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000199",
+    "drug_class": "carbapenem",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:18:00",
+    "kind": "differ"
+  },
+  {
+    "event_id": "evt-000200",
+    "drug_class": "glycopeptide",
+    "doctor_level": "associate_chief",
+    "microbiology": "no_pre_submit",
+    "time_window_days": 0,
+    "ts": "2026-07-16T12:19:00",
+    "kind": "differ"
+  }
+]
